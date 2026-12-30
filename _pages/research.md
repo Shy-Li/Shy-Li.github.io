@@ -11,7 +11,17 @@ My research connects optical measurement design, computational reconstruction, a
 
 # <span style="color:black; font-family:Arial, sans-serif; font-size: 22px;">Physics-informed neurophotonic systems for measuring brain dynamics</span>
 
-I develop optical imaging methods that combine physical models with machine learning to quantify brain dynamics. My work in laser speckle contrast imaging uses physics-informed neural networks to recover quantitative parameters without requiring ground-truth parameter labels. This approach enables rapid reconstruction while preserving consistency with the underlying optical model. [Published work](https://doi.org/10.1117/1.NPh.13.3.035012)
+I develop optical imaging methods that combine physical models with machine learning to quantify brain dynamics. My work in laser speckle contrast imaging (LSCI) uses physics-informed neural networks (PINNs) to recover quantitative parameters without requiring ground-truth parameter labels. This approach enables rapid reconstruction while preserving consistency with the underlying optical model.
+
+<figure style="max-width: 960px;">
+  <a href="/files/pinn-lsci.png" style="width: 100%;" aria-label="Enlarge the PINN–LSCI figure">
+    <picture>
+      <source media="(max-width: 700px)" srcset="/files/pinn-lsci-mobile.png" width="932" height="1832" />
+      <img src="/files/pinn-lsci.png" width="1920" height="1008" loading="lazy" alt="A PINN estimates parameters from multi-exposure images and uses a speckle model to predict the measured contrast. Maps show fast and slow decorrelation rates before stroke, during acute stroke, and two days later." />
+    </picture>
+  </a>
+  <figcaption>In this mouse, the blood flow signal remained low in the stroke core (green outline), while slower tissue dynamics partially recovered by day 2. Adapted from Figures 2c and 5 of <a href="https://doi.org/10.1117/1.NPh.13.3.035012">Li et al., <em>Neurophotonics</em> (2026)</a>.</figcaption>
+</figure>
 
 # <span style="color:black; font-family:Arial, sans-serif; font-size: 22px;">Interpretable and generalizable AI for brain injury and neurodegeneration</span>
 
